@@ -61,17 +61,13 @@ def download_image(url):
 
 # Part B: Sequential downloads
 
-# 1. Start timer
 t1 = time.perf_counter()
 
-# 2. Call the function in Part A with arguments from the list sequentially
 for url in img_urls:
     download_image(url)
 
-# 3. End timer
 t2 = time.perf_counter()
 
-# 4. Print elapsed times
 print(f"Elapsed time: {t2 - t1} seconds")
 
 # Part C: Threaded downloads
